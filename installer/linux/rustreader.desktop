@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=RustReader
+GenericName=PDF Reader & Editor
+GenericName[pt_BR]=Leitor e Editor de PDF
+Comment=Lightweight, fast PDF reader and editor written in pure Rust
+Comment[pt_BR]=Leitor e editor de PDF leve e rápido em Rust puro
+Exec=rustreader %f
+Icon=rustreader
+Terminal=false
+Categories=Office;Viewer;Graphics;
+MimeType=application/pdf;
+Keywords=pdf;reader;editor;annotation;sign;rust;
+StartupNotify=true
+StartupWMClass=rustreader
