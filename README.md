@@ -7,8 +7,8 @@
     <a href="https://github.com/RodrigoSilvaston/RustReader/releases/latest">
       <img src="https://img.shields.io/github/v/release/RodrigoSilvaston/RustReader?label=Version&color=2563eb&style=for-the-badge" alt="Latest Release" />
     </a>
-    <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20%7C%20LTSC%20%7C%20Server-0078D6?style=for-the-badge&logo=windows" alt="Windows" />
-    <img src="https://img.shields.io/badge/Linux-Wayland%20%26%20X11-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+    <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
     <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Rust" />
   </p>
 
