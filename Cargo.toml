@@ -1,0 +1,70 @@
+[package]
+name = "rustreader"
+version = "0.1.3"
+edition = "2021"
+license = "MIT"
+description = "Leitor e editor de PDF leve, rápido e multiplataforma em Rust puro"
+repository = "https://github.com/rustreader/RustReader"
+build = "build.rs"
+
+[[bin]]
+name = "rustreader"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+directories = "6"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+
+# GUI & native dialogs
+eframe = { version = "0.31.1", default-features = false, features = ["glow", "default_fonts", "x11", "wayland"] }
+rfd = { version = "0.15", features = ["xdg-portal", "async-std", "common-controls-v6"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+# Pure Rust PDF rendering & manipulation
+hayro = "0.10.0"
+lopdf = "0.35"
+
+# Pure Rust Digital Signature (A1 .pfx/.p12 + PAdES / CMS)
+p12-keystore = "0.4.3"
+cms = { version = "0.2.3", features = ["builder", "std"] }
+x509-cert = "0.2"
+der = "0.7"
+rsa = { version = "0.9", features = ["sha2"] }
+sha2 = "0.10"
+signature = "2"
+spki = "0.7"
+const-oid = { version = "0.9", features = ["db"] }
+
+# Auto-updater (GitHub Releases API)
+ureq = { version = "2", features = ["json", "tls"] }
+flate2 = "1"
+tar = "0.4"
+lzma-rs = "0.3"
+hex = "0.4"
+tempfile = "3"
+
+[target.'cfg(windows)'.dependencies]
+egui-winit = { version = "0.31.1", default-features = false, features = ["clipboard"] }
+raw-window-handle = "0.6"
+winit = { version = "0.30", default-features = false, features = ["rwh_06"] }
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Printing",
+    "Win32_Storage_Xps",
+    "Win32_System_Console",
+    "Win32_System_LibraryLoader",
+    "Win32_UI_Controls",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+opt-level = 3
+strip = "symbols"
