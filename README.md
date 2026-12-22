@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/icons/256x256/rustreader.png" alt="RustReader Logo" width="128" height="128" />
   <h1>RustReader</h1>
-  <p><strong>Leitor e editor de PDF leve, rápido e multiplataforma em Rust puro</strong></p>
+  <p><strong>Lightweight, fast, cross-platform PDF reader and editor written in Rust</strong></p>
 
   <p>
     <a href="https://github.com/RodrigoSilvaston/RustReader/releases/latest">
@@ -9,7 +9,7 @@
     </a>
     <img src="https://img.shields.io/badge/Windows-10%20%7C%2011%20%7C%20LTSC%20%7C%20Server-0078D6?style=for-the-badge&logo=windows" alt="Windows" />
     <img src="https://img.shields.io/badge/Linux-Wayland%20%26%20X11-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-    <img src="https://img.shields.io/badge/Written%20in-Pure%20Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Pure Rust" />
+    <img src="https://img.shields.io/badge/Rust-DEA584?style=for-the-badge&logo=rust&logoColor=black" alt="Rust" />
   </p>
 
   <p>
@@ -25,7 +25,7 @@
 
 ## 📌 About the Project
 
-**RustReader** is a lightweight, fast, open-source PDF reader and editor written in **100% pure Rust** — with zero external PDF C/C++ runtime dependencies (`pdfium`, `poppler`, or WebView2).
+**RustReader** is a lightweight, fast, open-source PDF reader and editor written in **Rust** — with zero external PDF C/C++ runtime dependencies (`pdfium`, `poppler`, or WebView2).
 
 Built to deliver a clean, distraction-free reading experience with identical typography (`Noto Sans`) and consistent layout across **Windows 10 / 11 / LTSC / Enterprise / Server** and **Linux (Wayland & X11 — GNOME, KDE Plasma, COSMIC, Pop!_OS, MATE, XFCE)**.
 
@@ -35,7 +35,7 @@ Built to deliver a clean, distraction-free reading experience with identical typ
 
 ## ✨ Key Features
 
-- **⚡ Fast Pure-Rust PDF Rendering:** Powered by `hayro` + `lopdf`, featuring continuous or single-page scrolling, zoom (`+`/`-`, fit width, fit page), page rotation, collapsible sidebar (thumbnails, outline/TOC, signatures), full-text search (`Ctrl+F`), drag-and-drop opening, and multi-document tabs.
+- **⚡ Fast Native Rust PDF Rendering:** Powered by `hayro` + `lopdf`, featuring continuous or single-page scrolling, zoom (`+`/`-`, fit width, fit page), page rotation, collapsible sidebar (thumbnails, outline/TOC, signatures), full-text search (`Ctrl+F`), drag-and-drop opening, and multi-document tabs.
 - **🖍️ Editing & Annotations:** Text selection & copy, highlight, underline, strikethrough, text comment boxes, and freehand ink drawing saved directly into standard PDF `/Annots`.
 - **🔐 Digital Signatures (A1 / PAdES):** Sign PDFs cryptographically using A1 `.pfx`/`.p12` certificates (`adbe.pkcs7.detached` CMS/PKCS#7) with optional visual signature stamp and signature inspection.
 - **🖨️ OS-Integrated Printing:** Native Win32 GDI printing directly from Rust on Windows (works even on Windows Server/LTSC without external PDF apps) and CUPS (`lp`/`lpstat`) integration on Linux.
